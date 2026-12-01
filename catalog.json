@@ -1,98 +1,6 @@
 {
-  "catalogVersion": 2,
-  "generatedAt": "2026-11-27T06:25:02.288Z",
-  "host": {
-    "id": "fast-window",
-    "name": "Fast Window",
-    "version": "1.9.4",
-    "platforms": {
-      "windows": {
-        "installerType": "msi",
-        "downloadUrl": "https://github.com/noelle-silva/fast-window/releases/download/vhost-1.9.4/fast-window-1.9.4-windows-x64.msi",
-        "sha256": "fddbabc4af78be284fe4a6ea1f24c3fcdef87e269f8d12a06a8bdd048c9be97f",
-        "sizeBytes": 3653632
-      }
-    }
-  },
   "apps": [
     {
-      "id": "clipboard-history",
-      "name": "剪贴板历史",
-      "description": "剪贴板历史 v5 canary 测试应用",
-      "version": "1.0.13",
-      "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJDbGlwYm9hcmQgSGlzdG9yeSI+DQogIDxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1MiIgcng9IjE0IiBmaWxsPSIjQTlEM0Q5IiAvPg0KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4NCiAgICA8cGF0aCBkPSJNMjYgMThoMTIiIC8+DQogICAgPHBhdGggZD0iTTI2IDE0aDEydjZIMjZ6IiAvPg0KICAgIDxwYXRoIGQ9Ik0yMiAyMHYzMGgyMFYyMCIgLz4NCiAgICA8cGF0aCBkPSJNMjYgMzBoMTIiIC8+DQogICAgPHBhdGggZD0iTTI2IDM4aDEwIiAvPg0KICA8L2c+DQo8L3N2Zz4NCg=="
-      },
-      "platforms": {
-        "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vclipboard-history-1.0.13/clipboard-history-1.0.13-windows.zip",
-          "sha256": "f6a40c8d6070cd0b8d3271ebc5d53d6bc62a793d519928f82e024da5ae2757c9",
-          "sizeBytes": 3684226
-        }
-      },
-      "displayMode": "default",
-      "commands": [
-        {
-          "id": "folders",
-          "title": "打开收藏夹"
-        }
-      ]
-    },
-    {
-      "type": "desktop-app",
-      "id": "folders",
-      "name": "收藏集",
-      "description": "收藏集 v5 应用，支持收藏文件夹、网址、文件、分组与桌面视图",
-      "version": "0.1.19",
-      "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGb2xkZXJzIj4NCiAgPHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjUyIiBoZWlnaHQ9IjUyIiByeD0iMTQiIGZpbGw9IiNEOUMwQTkiIC8+DQogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPg0KICAgIDxwYXRoIGQ9Ik0xNiAyNGgxNGw0IDRoMTR2MjJIMTZ6IiAvPg0KICAgIDxwYXRoIGQ9Ik0xNiAyNHYtNGgxNGw0IDQiIC8+DQogIDwvZz4NCjwvc3ZnPg0K"
-      },
-      "platforms": {
-        "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vfolders-0.1.19/folders-0.1.19-windows.zip",
-          "sha256": "ae49bbf277b98b0d4e0f52a9f87b69ae14a28faff1a8182e8792066b29089fc7",
-          "sizeBytes": 6470461
-        }
-      },
-      "displayMode": "default",
-      "commands": [
-        {
-          "id": "open-settings",
-          "title": "打开收藏集设置"
-        },
-        {
-          "id": "add-folder",
-          "title": "添加收藏文件夹"
-        },
-        {
-          "id": "open-folders",
-          "title": "打开收藏集"
-        },
-        {
-          "id": "add-collection",
-          "title": "添加收藏"
-        }
-      ]
-    },
-    {
-      "id": "ai-draw",
-      "name": "AI Draw",
-      "description": "AI 绘图 v5 应用，支持绘图供应商与设置入口",
-      "version": "0.1.9",
-      "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBSSBEcmF3Ij4NCiAgPHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjUyIiBoZWlnaHQ9IjUyIiByeD0iMTQiIGZpbGw9IiNDMEE5RDkiIC8+DQogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPg0KICAgIDxwYXRoIGQ9Ik0yMiA0MmwyMi0yMiA2IDYtMjIgMjJIMjJ6IiAvPg0KICAgIDxwYXRoIGQ9Ik0zOCAxOGw4IDgiIC8+DQogICAgPHBhdGggZD0iTTIyIDQybDEwLTItOC04LTIgMTB6IiAvPg0KICA8L2c+DQo8L3N2Zz4NCg=="
-      },
-      "platforms": {
-        "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vai-draw-0.1.9/ai-draw-0.1.9-windows.zip",
-          "sha256": "94fa6ff3e7eb2fc0bd681520da0856aa0ed71bdcab027be24213ce0c3b752a15",
-          "sizeBytes": 6383527
-        }
-      },
-      "displayMode": "default",
       "commands": [
         {
           "id": "open-settings",
@@ -102,25 +10,25 @@
           "id": "provider-settings",
           "title": "绘图供应商设置"
         }
-      ]
-    },
-    {
-      "id": "ai-once",
-      "name": "AI Once",
-      "description": "一次性 AI 提问与 Prompt 工作流 v5 应用",
-      "version": "0.1.9",
+      ],
+      "description": "AI 绘图 v5 应用，支持绘图供应商与设置入口",
+      "displayMode": "default",
       "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBSSBPbmNlIj4NCiAgPHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjUyIiBoZWlnaHQ9IjUyIiByeD0iMTQiIGZpbGw9IiNBOUQ5QzkiIC8+DQogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPg0KICAgIDxwYXRoIGQ9Ik0zMiAxNHY2IiAvPg0KICAgIDxwYXRoIGQ9Ik0yOCAxNGg4IiAvPg0KICAgIDxyZWN0IHg9IjE4IiB5PSIyMiIgd2lkdGg9IjI4IiBoZWlnaHQ9IjI0IiByeD0iOCIgLz4NCiAgICA8cGF0aCBkPSJNMjQgMzBoMCIgLz4NCiAgICA8cGF0aCBkPSJNNDAgMzBoMCIgLz4NCiAgICA8cGF0aCBkPSJNMjYgNDBoMTIiIC8+DQogIDwvZz4NCiAgPGcgZmlsbD0iI0ZGRkZGRiI+DQogICAgPGNpcmNsZSBjeD0iMjQiIGN5PSIzMCIgcj0iMi41IiAvPg0KICAgIDxjaXJjbGUgY3g9IjQwIiBjeT0iMzAiIHI9IjIuNSIgLz4NCiAgPC9nPg0KPC9zdmc+DQo="
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBSSBEcmF3Ij4NCiAgPHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjUyIiBoZWlnaHQ9IjUyIiByeD0iMTQiIGZpbGw9IiNDMEE5RDkiIC8+DQogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPg0KICAgIDxwYXRoIGQ9Ik0yMiA0MmwyMi0yMiA2IDYtMjIgMjJIMjJ6IiAvPg0KICAgIDxwYXRoIGQ9Ik0zOCAxOGw4IDgiIC8+DQogICAgPHBhdGggZD0iTTIyIDQybDEwLTItOC04LTIgMTB6IiAvPg0KICA8L2c+DQo8L3N2Zz4NCg==",
+        "type": "data"
       },
+      "id": "ai-draw",
+      "name": "AI Draw",
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vai-once-0.1.9/ai-once-0.1.9-windows.zip",
-          "sha256": "c6a3138ef92939d867292257cb09d3138c7cafa5b41f61fcb7467134b6e1d5ba",
-          "sizeBytes": 6010831
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vai-draw-0.1.9/ai-draw-0.1.9-windows.zip",
+          "sha256": "94fa6ff3e7eb2fc0bd681520da0856aa0ed71bdcab027be24213ce0c3b752a15",
+          "sizeBytes": 6383527
         }
       },
-      "displayMode": "default",
+      "version": "0.1.9"
+    },
+    {
       "commands": [
         {
           "id": "open-settings",
@@ -134,25 +42,25 @@
           "id": "new-prompt",
           "title": "新建一次性 Prompt"
         }
-      ]
-    },
-    {
-      "id": "ai-studio",
-      "name": "AI Studio",
-      "description": "多供应商与角色系统的 v5 AI Studio 应用",
-      "version": "0.1.10",
+      ],
+      "description": "一次性 AI 提问与 Prompt 工作流 v5 应用",
+      "displayMode": "default",
       "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBSSBDaGF0Ij4NCiAgPHBhdGgNCiAgICBkPSJNMjAgMTJoMjRjOC4yODQgMCAxNSA2LjcxNiAxNSAxNXYzYzAgOC4yODQtNi43MTYgMTUtMTUgMTVIMzEuNUwyMiA1NXYtMTBoLTJjLTguMjg0IDAtMTUtNi43MTYtMTUtMTV2LTNjMC04LjI4NCA2LjcxNi0xNSAxNS0xNVoiDQogICAgZmlsbD0iI0Q5QTNCMyINCiAgLz4NCiAgPGNpcmNsZSBjeD0iMjYiIGN5PSIyOSIgcj0iMyIgZmlsbD0iI0ZGRkZGRiIgLz4NCiAgPGNpcmNsZSBjeD0iMzQiIGN5PSIyOSIgcj0iMyIgZmlsbD0iI0ZGRkZGRiIgLz4NCiAgPGNpcmNsZSBjeD0iNDIiIGN5PSIyOSIgcj0iMyIgZmlsbD0iI0ZGRkZGRiIgLz4NCjwvc3ZnPg0K"
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBSSBPbmNlIj4NCiAgPHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjUyIiBoZWlnaHQ9IjUyIiByeD0iMTQiIGZpbGw9IiNBOUQ5QzkiIC8+DQogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPg0KICAgIDxwYXRoIGQ9Ik0zMiAxNHY2IiAvPg0KICAgIDxwYXRoIGQ9Ik0yOCAxNGg4IiAvPg0KICAgIDxyZWN0IHg9IjE4IiB5PSIyMiIgd2lkdGg9IjI4IiBoZWlnaHQ9IjI0IiByeD0iOCIgLz4NCiAgICA8cGF0aCBkPSJNMjQgMzBoMCIgLz4NCiAgICA8cGF0aCBkPSJNNDAgMzBoMCIgLz4NCiAgICA8cGF0aCBkPSJNMjYgNDBoMTIiIC8+DQogIDwvZz4NCiAgPGcgZmlsbD0iI0ZGRkZGRiI+DQogICAgPGNpcmNsZSBjeD0iMjQiIGN5PSIzMCIgcj0iMi41IiAvPg0KICAgIDxjaXJjbGUgY3g9IjQwIiBjeT0iMzAiIHI9IjIuNSIgLz4NCiAgPC9nPg0KPC9zdmc+DQo=",
+        "type": "data"
       },
+      "id": "ai-once",
+      "name": "AI Once",
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vai-studio-0.1.10/ai-studio-0.1.10-windows.zip",
-          "sha256": "56469c9b98971443302192a5818e0644ebdbc0fd729a479ee7b69d90f092582a",
-          "sizeBytes": 7728310
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vai-once-0.1.9/ai-once-0.1.9-windows.zip",
+          "sha256": "c6a3138ef92939d867292257cb09d3138c7cafa5b41f61fcb7467134b6e1d5ba",
+          "sizeBytes": 6010831
         }
       },
-      "displayMode": "default",
+      "version": "0.1.9"
+    },
+    {
       "commands": [
         {
           "id": "new-chat",
@@ -170,26 +78,25 @@
           "id": "open-settings",
           "title": "打开设置"
         }
-      ]
-    },
-    {
-      "type": "desktop-app",
-      "id": "command-runner",
-      "name": "Command Runner",
-      "description": "以仓库为单位管理和一键运行命令行命令",
-      "version": "0.1.16",
+      ],
+      "description": "多供应商与角色系统的 v5 AI Studio 应用",
+      "displayMode": "default",
       "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJDb21tYW5kIFJ1bm5lciI+DQogIDxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1MiIgcng9IjE0IiBmaWxsPSIjQTlCNEQ5IiAvPg0KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4NCiAgICA8cmVjdCB4PSIxNiIgeT0iMTgiIHdpZHRoPSIzMiIgaGVpZ2h0PSIyOCIgcng9IjYiIC8+DQogICAgPHBhdGggZD0iTTE2IDI2aDMyIiAvPg0KICAgIDxwYXRoIGQ9Ik0yMiAzM2w1IDUtNSA1IiAvPg0KICAgIDxwYXRoIGQ9Ik0zMiA0M2g4IiAvPg0KICA8L2c+DQo8L3N2Zz4NCg=="
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBSSBDaGF0Ij4NCiAgPHBhdGgNCiAgICBkPSJNMjAgMTJoMjRjOC4yODQgMCAxNSA2LjcxNiAxNSAxNXYzYzAgOC4yODQtNi43MTYgMTUtMTUgMTVIMzEuNUwyMiA1NXYtMTBoLTJjLTguMjg0IDAtMTUtNi43MTYtMTUtMTV2LTNjMC04LjI4NCA2LjcxNi0xNSAxNS0xNVoiDQogICAgZmlsbD0iI0Q5QTNCMyINCiAgLz4NCiAgPGNpcmNsZSBjeD0iMjYiIGN5PSIyOSIgcj0iMyIgZmlsbD0iI0ZGRkZGRiIgLz4NCiAgPGNpcmNsZSBjeD0iMzQiIGN5PSIyOSIgcj0iMyIgZmlsbD0iI0ZGRkZGRiIgLz4NCiAgPGNpcmNsZSBjeD0iNDIiIGN5PSIyOSIgcj0iMyIgZmlsbD0iI0ZGRkZGRiIgLz4NCjwvc3ZnPg0K",
+        "type": "data"
       },
+      "id": "ai-studio",
+      "name": "AI Studio",
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vcommand-runner-0.1.16/command-runner-0.1.16-windows.zip",
-          "sha256": "1864c4fbfb8e28abcb295f247a6997dd9d7b28419df9a8682b06a6fc22563c2c",
-          "sizeBytes": 6052142
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vai-studio-0.1.10/ai-studio-0.1.10-windows.zip",
+          "sha256": "56469c9b98971443302192a5818e0644ebdbc0fd729a479ee7b69d90f092582a",
+          "sizeBytes": 7728310
         }
       },
-      "displayMode": "default",
+      "version": "0.1.10"
+    },
+    {
       "commands": [
         {
           "id": "open-command-runner",
@@ -203,151 +110,26 @@
           "id": "open-settings",
           "title": "打开 Command Runner 设置"
         }
-      ]
-    },
-    {
-      "type": "service-app",
-      "id": "eucli-box",
-      "name": "eucli-box",
-      "description": "eucli-AI agent 内核",
-      "version": "0.1.30",
-      "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1ib3giPgogIDxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1MiIgcng9IjE0IiBmaWxsPSIjOUZDOUMwIiAvPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgogICAgPHBhdGggZD0iTTE4IDI1bDE0LTcgMTQgNy0xNCA3LTE0LTd6IiAvPgogICAgPHBhdGggZD0iTTE4IDI1djE0bDE0IDdWMzIiIC8+CiAgICA8cGF0aCBkPSJNNDYgMjV2MTRsLTE0IDciIC8+CiAgPC9nPgogIDxjaXJjbGUgY3g9IjI1IiBjeT0iMzUiIHI9IjIuNSIgZmlsbD0iI0ZGRkZGRiIgLz4KPC9zdmc+Cg=="
-      },
-      "platforms": {
-        "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veucli-box-0.1.30/eucli-box_0.1.30_windows-x64.zip",
-          "sha256": "a08f6275d45c4bf2177a43a2e6f09ccdfdb58834ae763207426c681967c6cc0e",
-          "sizeBytes": 8402495
-        }
-      },
-      "commands": []
-    },
-    {
-      "type": "service-app",
-      "id": "eucli-code-factory",
-      "name": "eucli-code-factory",
-      "description": "多分支并行开发体系的服务器：管理开发空间、分支实例测试与合并队列",
-      "version": "0.2.2",
-      "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4NCiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMwZjc2NmUiLz4NCiAgPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjMuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4NCiAgICA8cGF0aCBkPSJNMTggMTR2MzYiLz4NCiAgICA8cGF0aCBkPSJNMTggMjJjMCA4IDEyIDYgMTIgMTZ2MTIiLz4NCiAgICA8cGF0aCBkPSJNMTggMzBjMCA2IDIyIDQgMjIgMTJ2OCIvPg0KICA8L2c+DQogIDxnIGZpbGw9IiNmZmZmZmYiPg0KICAgIDxjaXJjbGUgY3g9IjE4IiBjeT0iMTQiIHI9IjQiLz4NCiAgICA8Y2lyY2xlIGN4PSIxOCIgY3k9IjUwIiByPSI0Ii8+DQogIDwvZz4NCiAgPGcgZmlsbD0iI2ZiYmYyNCI+DQogICAgPGNpcmNsZSBjeD0iMzAiIGN5PSI1MCIgcj0iMy41Ii8+DQogICAgPGNpcmNsZSBjeD0iNDAiIGN5PSI1MCIgcj0iMy41Ii8+DQogIDwvZz4NCjwvc3ZnPg0K"
-      },
-      "platforms": {
-        "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veucli-code-factory-0.2.2/eucli-code-factory-0.2.2-windows.zip",
-          "sha256": "ea37df5e5257d8f9394660a9b3c1299e3d1b3ce3ca851b092166a1f7f7cde45d",
-          "sizeBytes": 3646534
-        }
-      },
-      "commands": []
-    },
-    {
-      "type": "desktop-app",
-      "id": "eucli-code-factory-console",
-      "name": "eucli-code-factory-console",
-      "description": "eucli-cfd 的可视化客户端：观测与操作开发空间、分支、合并队列与作业",
-      "version": "0.2.2",
-      "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1jb2RlLWZhY3RvcnktY29uc29sZSI+DQogIDxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE0IiBmaWxsPSIjMWY1ZjRmIi8+DQogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2Utd2lkdGg9IjMiPg0KICAgIDxwYXRoIGQ9Ik0xNyA0NFYyNmw3IDcgNy03djE4Ii8+DQogICAgPHBhdGggZD0iTTQxIDI2djE4bDctNSIvPg0KICA8L2c+DQogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2Utd2lkdGg9IjMiPg0KICAgIDxjaXJjbGUgY3g9IjQ1IiBjeT0iMjAiIHI9IjQuNSIvPg0KICAgIDxwYXRoIGQ9Ik00NSAxMi41djNNNDUgMjQuNXYzTTM3LjUgMjBoM000OS41IDIwaDNNMzkuNyAxNC43bDIuMSAyLjFNNDguMiAyMy4ybDIuMSAyLjFNNTAuMyAxNC43bC0yLjEgMi4xTTQxLjggMjMuMmwtMi4xIDIuMSIvPg0KICA8L2c+DQo8L3N2Zz4NCg=="
-      },
-      "platforms": {
-        "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veucli-code-factory-console-0.2.2/eucli-code-factory-console-0.2.2-windows.zip",
-          "sha256": "4d1a0ccb1c586ac80a9bc99815cc0b019fd457666775e4b8bbbff353b94c8140",
-          "sizeBytes": 6557793
-        }
-      },
-      "commands": [
-        {
-          "id": "open-console",
-          "title": "打开 eucli-code-factory-console"
-        },
-        {
-          "id": "open-jobs",
-          "title": "查看作业中心"
-        },
-        {
-          "id": "open-connection",
-          "title": "设置服务器连接"
-        }
-      ]
-    },
-    {
-      "type": "service-app",
-      "id": "eucli-deep-wiki",
-      "name": "eucli-deep-wiki",
-      "description": "参考仓库服务端：托管参考仓库并对外提供检索与管理接口",
-      "version": "0.1.3",
-      "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1kZWVwLXdpa2kiPgogIDxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1MiIgcng9IjE0IiBmaWxsPSIjQzdCNDlCIiAvPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgogICAgPHBhdGggZD0iTTE0IDIxYzYtMyAxMi0zIDE4IDEgNi00IDEyLTQgMTgtMXYyNGMtNi0zLTEyLTMtMTggMS02LTQtMTItNC0xOC0xeiIgLz4KICAgIDxwYXRoIGQ9Ik0zMiAyMnYyNCIgLz4KICAgIDxwYXRoIGQ9Ik0zOCAzMGg2IiAvPgogICAgPHBhdGggZD0iTTM4IDM2aDYiIC8+CiAgPC9nPgo8L3N2Zz4K"
-      },
-      "platforms": {
-        "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veucli-deep-wiki-0.1.3/eucli-deep-wiki_0.1.3_windows-x64.zip",
-          "sha256": "5acb7160b9106ded789a2b8ea2c21f850812a88fa98944c95a0e7c4225e45940",
-          "sizeBytes": 3049639
-        }
-      },
-      "commands": []
-    },
-    {
-      "type": "desktop-app",
-      "id": "eucli-studio",
-      "name": "eucli-studio",
-      "description": "多供应商与角色系统的 v5 eucli-studio 应用",
-      "version": "0.7.2",
-      "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1zdHVkaW8iPg0KICA8cmVjdCB4PSI2IiB5PSI2IiB3aWR0aD0iNTIiIGhlaWdodD0iNTIiIHJ4PSIxNCIgZmlsbD0iI0E5QkZERSIgLz4NCiAgPHBhdGggZD0iTTMxIDE2TDM1IDI5TDQ4IDMzTDM1IDM3TDMxIDUwTDI3IDM3TDE0IDMzTDI3IDI5WiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMuNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz4NCiAgPHBhdGggZD0iTTQ3IDExTDQ4LjUgMTUuNUw1MyAxN0w0OC41IDE4LjVMNDcgMjNMNDUuNSAxOC41TDQxIDE3TDQ1LjUgMTUuNVoiIGZpbGw9IiNmZmYiIC8+DQo8L3N2Zz4NCg=="
-      },
-      "platforms": {
-        "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veucli-studio-0.7.2/eucli-studio-0.7.2-windows.zip",
-          "sha256": "5dceb07827619843be68e91eeb2f416f890f5ef81c58bb095462619a4ddcb3fd",
-          "sizeBytes": 8498070
-        }
-      },
-      "commands": [
-        {
-          "id": "new-chat",
-          "title": "新建对话"
-        },
-        {
-          "id": "open-studio",
-          "title": "打开 eucli-studio"
-        },
-        {
-          "id": "provider-settings",
-          "title": "模型提供商设置"
-        },
-        {
-          "id": "open-settings",
-          "title": "打开设置"
-        }
-      ]
-    },
-    {
-      "type": "desktop-app",
-      "id": "everything",
-      "name": "Everything",
-      "description": "Fast Window v5 Everything 搜索应用",
-      "version": "0.1.7",
-      "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkV2ZXJ5dGhpbmciPg0KICA8cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgcng9IjMwIiBmaWxsPSIjZmZmZmZmIi8+DQogIDxjaXJjbGUgY3g9IjU3IiBjeT0iNTYiIHI9IjI2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmOTczMTYiIHN0cm9rZS13aWR0aD0iMTIiLz4NCiAgPHBhdGggZD0ibTc4IDc3IDIzIDIzIiBmaWxsPSJub25lIiBzdHJva2U9IiNmOTczMTYiIHN0cm9rZS13aWR0aD0iMTMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KPC9zdmc+DQo="
-      },
-      "platforms": {
-        "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veverything-0.1.7/everything-0.1.7-windows.zip",
-          "sha256": "d3da78c21417b959ad0a4991f6224f9b6317cf0c2fa5e06b8d702a80f4dab4ac",
-          "sizeBytes": 6817237
-        }
-      },
+      ],
+      "description": "以仓库为单位管理和一键运行命令行命令",
       "displayMode": "default",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJDb21tYW5kIFJ1bm5lciI+DQogIDxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1MiIgcng9IjE0IiBmaWxsPSIjQTlCNEQ5IiAvPg0KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4NCiAgICA8cmVjdCB4PSIxNiIgeT0iMTgiIHdpZHRoPSIzMiIgaGVpZ2h0PSIyOCIgcng9IjYiIC8+DQogICAgPHBhdGggZD0iTTE2IDI2aDMyIiAvPg0KICAgIDxwYXRoIGQ9Ik0yMiAzM2w1IDUtNSA1IiAvPg0KICAgIDxwYXRoIGQ9Ik0zMiA0M2g4IiAvPg0KICA8L2c+DQo8L3N2Zz4NCg==",
+        "type": "data"
+      },
+      "id": "command-runner",
+      "name": "Command Runner",
+      "platforms": {
+        "windows": {
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vcommand-runner-0.1.16/command-runner-0.1.16-windows.zip",
+          "sha256": "1864c4fbfb8e28abcb295f247a6997dd9d7b28419df9a8682b06a6fc22563c2c",
+          "sizeBytes": 6052142
+        }
+      },
+      "type": "desktop-app",
+      "version": "0.1.16"
+    },
+    {
       "commands": [
         {
           "id": "open-search",
@@ -361,25 +143,26 @@
           "id": "show-setup",
           "title": "打开 Everything 设置"
         }
-      ]
-    },
-    {
-      "type": "desktop-app",
-      "id": "hypercortex",
-      "name": "HyperCortex",
-      "description": "HyperCortex v5 知识库、笔记与附件工作台",
-      "version": "0.4.8",
+      ],
+      "description": "Fast Window v5 Everything 搜索应用",
+      "displayMode": "default",
       "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij4NCiAgPHJlY3QgeD0iNiIgeT0iOCIgd2lkdGg9IjUyIiBoZWlnaHQ9IjQ4IiByeD0iMTAiIGZpbGw9IiMxMTE4MjciLz4NCiAgPHBhdGggZD0iTTE4IDIyaDI4TTE4IDMyaDIyTTE4IDQyaDI2IiBzdHJva2U9IiNFNUU3RUIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogIDxjaXJjbGUgY3g9IjQ4IiBjeT0iMTgiIHI9IjYiIGZpbGw9IiNGNTlFMEIiLz4NCjwvc3ZnPg0K"
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkV2ZXJ5dGhpbmciPg0KICA8cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgcng9IjMwIiBmaWxsPSIjZmZmZmZmIi8+DQogIDxjaXJjbGUgY3g9IjU3IiBjeT0iNTYiIHI9IjI2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmOTczMTYiIHN0cm9rZS13aWR0aD0iMTIiLz4NCiAgPHBhdGggZD0ibTc4IDc3IDIzIDIzIiBmaWxsPSJub25lIiBzdHJva2U9IiNmOTczMTYiIHN0cm9rZS13aWR0aD0iMTMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KPC9zdmc+DQo=",
+        "type": "data"
       },
+      "id": "everything",
+      "name": "Everything",
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vhypercortex-0.4.8/hypercortex-0.4.8-windows.zip",
-          "sha256": "b0033b63d779cb0bfd97c30df852852ad8158ed8b8ee91f1f7dc3f6930b2bb1a",
-          "sizeBytes": 41307405
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veverything-0.1.7/everything-0.1.7-windows.zip",
+          "sha256": "d3da78c21417b959ad0a4991f6224f9b6317cf0c2fa5e06b8d702a80f4dab4ac",
+          "sizeBytes": 6817237
         }
       },
+      "type": "desktop-app",
+      "version": "0.1.7"
+    },
+    {
       "commands": [
         {
           "id": "new-note",
@@ -401,25 +184,25 @@
           "id": "open-assets",
           "title": "打开附件库"
         }
-      ]
-    },
-    {
-      "id": "quick-bar",
-      "name": "Quick Bar",
-      "description": "划词助手 - 选中文字后弹出快捷操作浮动工具栏",
-      "version": "0.1.4",
+      ],
+      "description": "HyperCortex v5 知识库、笔记与附件工作台",
       "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlF1aWNrIEJhciI+DQogIDxkZWZzPg0KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIyMCIgeTE9IjE0IiB4Mj0iMTA4IiB5Mj0iMTE2IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+DQogICAgICA8c3RvcCBzdG9wLWNvbG9yPSIjZjRmMGU2Ii8+DQogICAgICA8c3RvcCBvZmZzZXQ9IjAuNTYiIHN0b3AtY29sb3I9IiNkY2U3ZGMiLz4NCiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2E5YmRhZCIvPg0KICAgIDwvbGluZWFyR3JhZGllbnQ+DQogICAgPGxpbmVhckdyYWRpZW50IGlkPSJjYXJkIiB4MT0iMzIiIHkxPSIzNCIgeDI9Ijk4IiB5Mj0iOTgiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4NCiAgICAgIDxzdG9wIHN0b3AtY29sb3I9IiNmZmZkZjciLz4NCiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2VlZjNlYSIvPg0KICAgIDwvbGluZWFyR3JhZGllbnQ+DQogICAgPGZpbHRlciBpZD0ic2hhZG93IiB4PSIxMiIgeT0iMTQiIHdpZHRoPSIxMDQiIGhlaWdodD0iMTA0IiBjb2xvci1pbnRlcnBvbGF0aW9uLWZpbHRlcnM9InNSR0IiIGZpbHRlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+DQogICAgICA8ZmVEcm9wU2hhZG93IGR4PSIwIiBkeT0iNSIgc3RkRGV2aWF0aW9uPSI1IiBmbG9vZC1jb2xvcj0iIzRhNWQ0ZCIgZmxvb2Qtb3BhY2l0eT0iMC4xOCIvPg0KICAgIDwvZmlsdGVyPg0KICA8L2RlZnM+DQogIDxyZWN0IHg9IjEwIiB5PSIxMCIgd2lkdGg9IjEwOCIgaGVpZ2h0PSIxMDgiIHJ4PSIzMCIgZmlsbD0idXJsKCNiZykiLz4NCiAgPHBhdGggZD0iTTMwIDM1aDY4YzYuMSAwIDExIDQuOSAxMSAxMXY0M2MwIDYuMS00LjkgMTEtMTEgMTFIMzBjLTYuMSAwLTExLTQuOS0xMS0xMVY0NmMwLTYuMSA0LjktMTEgMTEtMTFaIiBmaWxsPSJ1cmwoI2NhcmQpIiBmaWx0ZXI9InVybCgjc2hhZG93KSIvPg0KICA8cGF0aCBkPSJNMzQgNTRoMzlNMzQgNjhoNjBNMzQgODJoMzEiIHN0cm9rZT0iIzUzNmI1OCIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgPHBhdGggZD0iTTc4IDUyaDE4djE4SDc4eiIgZmlsbD0iI2Q4ZTZkNyIvPg0KICA8cGF0aCBkPSJNODIgNTZoMTBNODIgNjZoMTAiIHN0cm9rZT0iIzZmOGI3MiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgPHBhdGggZD0iTTgzIDkxbDEwIDEwIDE4LTIyIiBmaWxsPSJub25lIiBzdHJva2U9IiM2ZjgyNmIiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+DQogIDxjaXJjbGUgY3g9Ijk4IiBjeT0iMzUiIHI9IjgiIGZpbGw9IiM3ZjlhODIiLz4NCjwvc3ZnPg0K"
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij4NCiAgPHJlY3QgeD0iNiIgeT0iOCIgd2lkdGg9IjUyIiBoZWlnaHQ9IjQ4IiByeD0iMTAiIGZpbGw9IiMxMTE4MjciLz4NCiAgPHBhdGggZD0iTTE4IDIyaDI4TTE4IDMyaDIyTTE4IDQyaDI2IiBzdHJva2U9IiNFNUU3RUIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogIDxjaXJjbGUgY3g9IjQ4IiBjeT0iMTgiIHI9IjYiIGZpbGw9IiNGNTlFMEIiLz4NCjwvc3ZnPg0K",
+        "type": "data"
       },
+      "id": "hypercortex",
+      "name": "HyperCortex",
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vquick-bar-0.1.4/quick-bar-0.1.4-windows.zip",
-          "sha256": "2a3d04414da39d0a75871f9f310b9bb113c7d36f06c0f8e794607362db357123",
-          "sizeBytes": 37948473
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vhypercortex-0.4.8/hypercortex-0.4.8-windows.zip",
+          "sha256": "b0033b63d779cb0bfd97c30df852852ad8158ed8b8ee91f1f7dc3f6930b2bb1a",
+          "sizeBytes": 41307405
         }
       },
-      "displayMode": "default",
+      "type": "desktop-app",
+      "version": "0.4.8"
+    },
+    {
       "commands": [
         {
           "id": "open-settings",
@@ -429,18 +212,159 @@
           "id": "show-health",
           "title": "查看健康状态"
         }
-      ]
+      ],
+      "description": "划词助手 - 选中文字后弹出快捷操作浮动工具栏",
+      "displayMode": "default",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlF1aWNrIEJhciI+DQogIDxkZWZzPg0KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIyMCIgeTE9IjE0IiB4Mj0iMTA4IiB5Mj0iMTE2IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+DQogICAgICA8c3RvcCBzdG9wLWNvbG9yPSIjZjRmMGU2Ii8+DQogICAgICA8c3RvcCBvZmZzZXQ9IjAuNTYiIHN0b3AtY29sb3I9IiNkY2U3ZGMiLz4NCiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2E5YmRhZCIvPg0KICAgIDwvbGluZWFyR3JhZGllbnQ+DQogICAgPGxpbmVhckdyYWRpZW50IGlkPSJjYXJkIiB4MT0iMzIiIHkxPSIzNCIgeDI9Ijk4IiB5Mj0iOTgiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4NCiAgICAgIDxzdG9wIHN0b3AtY29sb3I9IiNmZmZkZjciLz4NCiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2VlZjNlYSIvPg0KICAgIDwvbGluZWFyR3JhZGllbnQ+DQogICAgPGZpbHRlciBpZD0ic2hhZG93IiB4PSIxMiIgeT0iMTQiIHdpZHRoPSIxMDQiIGhlaWdodD0iMTA0IiBjb2xvci1pbnRlcnBvbGF0aW9uLWZpbHRlcnM9InNSR0IiIGZpbHRlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+DQogICAgICA8ZmVEcm9wU2hhZG93IGR4PSIwIiBkeT0iNSIgc3RkRGV2aWF0aW9uPSI1IiBmbG9vZC1jb2xvcj0iIzRhNWQ0ZCIgZmxvb2Qtb3BhY2l0eT0iMC4xOCIvPg0KICAgIDwvZmlsdGVyPg0KICA8L2RlZnM+DQogIDxyZWN0IHg9IjEwIiB5PSIxMCIgd2lkdGg9IjEwOCIgaGVpZ2h0PSIxMDgiIHJ4PSIzMCIgZmlsbD0idXJsKCNiZykiLz4NCiAgPHBhdGggZD0iTTMwIDM1aDY4YzYuMSAwIDExIDQuOSAxMSAxMXY0M2MwIDYuMS00LjkgMTEtMTEgMTFIMzBjLTYuMSAwLTExLTQuOS0xMS0xMVY0NmMwLTYuMSA0LjktMTEgMTEtMTFaIiBmaWxsPSJ1cmwoI2NhcmQpIiBmaWx0ZXI9InVybCgjc2hhZG93KSIvPg0KICA8cGF0aCBkPSJNMzQgNTRoMzlNMzQgNjhoNjBNMzQgODJoMzEiIHN0cm9rZT0iIzUzNmI1OCIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgPHBhdGggZD0iTTc4IDUyaDE4djE4SDc4eiIgZmlsbD0iI2Q4ZTZkNyIvPg0KICA8cGF0aCBkPSJNODIgNTZoMTBNODIgNjZoMTAiIHN0cm9rZT0iIzZmOGI3MiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgPHBhdGggZD0iTTgzIDkxbDEwIDEwIDE4LTIyIiBmaWxsPSJub25lIiBzdHJva2U9IiM2ZjgyNmIiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+DQogIDxjaXJjbGUgY3g9Ijk4IiBjeT0iMzUiIHI9IjgiIGZpbGw9IiM3ZjlhODIiLz4NCjwvc3ZnPg0K",
+        "type": "data"
+      },
+      "id": "quick-bar",
+      "name": "Quick Bar",
+      "platforms": {
+        "windows": {
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vquick-bar-0.1.4/quick-bar-0.1.4-windows.zip",
+          "sha256": "2a3d04414da39d0a75871f9f310b9bb113c7d36f06c0f8e794607362db357123",
+          "sizeBytes": 37948473
+        }
+      },
+      "version": "0.1.4"
     },
     {
+      "commands": [],
+      "description": "eucli-AI agent 内核",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1ib3giPgogIDxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1MiIgcng9IjE0IiBmaWxsPSIjOUZDOUMwIiAvPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgogICAgPHBhdGggZD0iTTE4IDI1bDE0LTcgMTQgNy0xNCA3LTE0LTd6IiAvPgogICAgPHBhdGggZD0iTTE4IDI1djE0bDE0IDdWMzIiIC8+CiAgICA8cGF0aCBkPSJNNDYgMjV2MTRsLTE0IDciIC8+CiAgPC9nPgogIDxjaXJjbGUgY3g9IjI1IiBjeT0iMzUiIHI9IjIuNSIgZmlsbD0iI0ZGRkZGRiIgLz4KPC9zdmc+Cg==",
+        "type": "data"
+      },
+      "id": "eucli-box",
+      "name": "eucli-box",
+      "platforms": {
+        "windows": {
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veucli-box-0.1.30/eucli-box_0.1.30_windows-x64.zip",
+          "sha256": "a08f6275d45c4bf2177a43a2e6f09ccdfdb58834ae763207426c681967c6cc0e",
+          "sizeBytes": 8402495
+        }
+      },
+      "type": "service-app",
+      "version": "0.1.30"
+    },
+    {
+      "commands": [],
+      "description": "多分支并行开发体系的服务器：开分支与退役、分配实例身份与端口、PR 看板",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4KICA8cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iIzBmNzY2ZSIvPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIzLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgICA8cGF0aCBkPSJNMTggMTR2MzYiLz4KICAgIDxwYXRoIGQ9Ik0xOCAyMmMwIDggMTIgNiAxMiAxNnYxMiIvPgogICAgPHBhdGggZD0iTTE4IDMwYzAgNiAyMiA0IDIyIDEydjgiLz4KICA8L2c+CiAgPGcgZmlsbD0iI2ZmZmZmZiI+CiAgICA8Y2lyY2xlIGN4PSIxOCIgY3k9IjE0IiByPSI0Ii8+CiAgICA8Y2lyY2xlIGN4PSIxOCIgY3k9IjUwIiByPSI0Ii8+CiAgPC9nPgogIDxnIGZpbGw9IiNmYmJmMjQiPgogICAgPGNpcmNsZSBjeD0iMzAiIGN5PSI1MCIgcj0iMy41Ii8+CiAgICA8Y2lyY2xlIGN4PSI0MCIgY3k9IjUwIiByPSIzLjUiLz4KICA8L2c+Cjwvc3ZnPgo=",
+        "type": "data"
+      },
+      "id": "eucli-code-factory",
+      "name": "eucli-code-factory",
+      "platforms": {
+        "windows": {
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veucli-code-factory-0.3.0/eucli-code-factory-0.3.0-windows.zip",
+          "sha256": "93d9956ebc5eb9c1a7a59355dec294e1abea6fcb8e093a86427f25372c6c42bd",
+          "sizeBytes": 3531746
+        }
+      },
+      "type": "service-app",
+      "version": "0.3.0"
+    },
+    {
+      "commands": [
+        {
+          "id": "open-console",
+          "title": "打开 eucli-code-factory-console"
+        },
+        {
+          "id": "open-jobs",
+          "title": "查看作业中心"
+        },
+        {
+          "id": "open-connection",
+          "title": "设置服务器连接"
+        }
+      ],
+      "description": "eucli-cfd 的可视化客户端：观测与操作开发空间、分支、合并队列与作业",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1jb2RlLWZhY3RvcnktY29uc29sZSI+DQogIDxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE0IiBmaWxsPSIjMWY1ZjRmIi8+DQogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2Utd2lkdGg9IjMiPg0KICAgIDxwYXRoIGQ9Ik0xNyA0NFYyNmw3IDcgNy03djE4Ii8+DQogICAgPHBhdGggZD0iTTQxIDI2djE4bDctNSIvPg0KICA8L2c+DQogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2Utd2lkdGg9IjMiPg0KICAgIDxjaXJjbGUgY3g9IjQ1IiBjeT0iMjAiIHI9IjQuNSIvPg0KICAgIDxwYXRoIGQ9Ik00NSAxMi41djNNNDUgMjQuNXYzTTM3LjUgMjBoM000OS41IDIwaDNNMzkuNyAxNC43bDIuMSAyLjFNNDguMiAyMy4ybDIuMSAyLjFNNTAuMyAxNC43bC0yLjEgMi4xTTQxLjggMjMuMmwtMi4xIDIuMSIvPg0KICA8L2c+DQo8L3N2Zz4NCg==",
+        "type": "data"
+      },
+      "id": "eucli-code-factory-console",
+      "name": "eucli-code-factory-console",
+      "platforms": {
+        "windows": {
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veucli-code-factory-console-0.2.2/eucli-code-factory-console-0.2.2-windows.zip",
+          "sha256": "4d1a0ccb1c586ac80a9bc99815cc0b019fd457666775e4b8bbbff353b94c8140",
+          "sizeBytes": 6557793
+        }
+      },
       "type": "desktop-app",
+      "version": "0.2.2"
+    },
+    {
+      "commands": [],
+      "description": "参考仓库服务端：托管参考仓库并对外提供检索与管理接口",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1kZWVwLXdpa2kiPgogIDxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1MiIgcng9IjE0IiBmaWxsPSIjQzdCNDlCIiAvPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgogICAgPHBhdGggZD0iTTE0IDIxYzYtMyAxMi0zIDE4IDEgNi00IDEyLTQgMTgtMXYyNGMtNi0zLTEyLTMtMTggMS02LTQtMTItNC0xOC0xeiIgLz4KICAgIDxwYXRoIGQ9Ik0zMiAyMnYyNCIgLz4KICAgIDxwYXRoIGQ9Ik0zOCAzMGg2IiAvPgogICAgPHBhdGggZD0iTTM4IDM2aDYiIC8+CiAgPC9nPgo8L3N2Zz4K",
+        "type": "data"
+      },
+      "id": "eucli-deep-wiki",
+      "name": "eucli-deep-wiki",
+      "platforms": {
+        "windows": {
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veucli-deep-wiki-0.1.3/eucli-deep-wiki_0.1.3_windows-x64.zip",
+          "sha256": "5acb7160b9106ded789a2b8ea2c21f850812a88fa98944c95a0e7c4225e45940",
+          "sizeBytes": 3049639
+        }
+      },
+      "type": "service-app",
+      "version": "0.1.3"
+    },
+    {
+      "commands": [
+        {
+          "id": "new-chat",
+          "title": "新建对话"
+        },
+        {
+          "id": "open-studio",
+          "title": "打开 eucli-studio"
+        },
+        {
+          "id": "provider-settings",
+          "title": "模型提供商设置"
+        },
+        {
+          "id": "open-settings",
+          "title": "打开设置"
+        }
+      ],
+      "description": "多供应商与角色系统的 v5 eucli-studio 应用",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1zdHVkaW8iPg0KICA8cmVjdCB4PSI2IiB5PSI2IiB3aWR0aD0iNTIiIGhlaWdodD0iNTIiIHJ4PSIxNCIgZmlsbD0iI0E5QkZERSIgLz4NCiAgPHBhdGggZD0iTTMxIDE2TDM1IDI5TDQ4IDMzTDM1IDM3TDMxIDUwTDI3IDM3TDE0IDMzTDI3IDI5WiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMuNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz4NCiAgPHBhdGggZD0iTTQ3IDExTDQ4LjUgMTUuNUw1MyAxN0w0OC41IDE4LjVMNDcgMjNMNDUuNSAxOC41TDQxIDE3TDQ1LjUgMTUuNVoiIGZpbGw9IiNmZmYiIC8+DQo8L3N2Zz4NCg==",
+        "type": "data"
+      },
+      "id": "eucli-studio",
+      "name": "eucli-studio",
+      "platforms": {
+        "windows": {
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veucli-studio-0.7.2/eucli-studio-0.7.2-windows.zip",
+          "sha256": "5dceb07827619843be68e91eeb2f416f890f5ef81c58bb095462619a4ddcb3fd",
+          "sizeBytes": 8498070
+        }
+      },
+      "type": "desktop-app",
+      "version": "0.7.2"
+    },
+    {
+      "commands": [],
+      "description": "Fast Window v5 独立 App：收藏桌面（网址收藏 + 桌面图标 + 收纳夹）+ 内嵌浏览栈（网页窗口 + 视频倍速）",
+      "displayMode": "default",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJ3ZWJ2aWV3Ij4NCiAgPHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjUyIiBoZWlnaHQ9IjUyIiByeD0iMTQiIGZpbGw9IiNBOUM2RTAiIC8+DQogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPg0KICAgIDxyZWN0IHg9IjE2IiB5PSIxNCIgd2lkdGg9IjMyIiBoZWlnaHQ9IjM2IiByeD0iNyIgLz4NCiAgICA8cGF0aCBkPSJNMTYgMjRoMzIiIC8+DQogICAgPGNpcmNsZSBjeD0iMzIiIGN5PSIzNyIgcj0iNyIgLz4NCiAgICA8cGF0aCBkPSJNMjUgMzdoMTRNMjkgMzEuNWExMCAxMCAwIDAgMCAwIDExTTM1IDMxLjVhMTAgMTAgMCAwIDEgMCAxMSIgLz4NCiAgPC9nPg0KPC9zdmc+DQo=",
+        "type": "data"
+      },
       "id": "webview",
       "name": "webview",
-      "description": "Fast Window v5 独立 App：收藏桌面（网址收藏 + 桌面图标 + 收纳夹）+ 内嵌浏览栈（网页窗口 + 视频倍速）",
-      "version": "0.1.16",
-      "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJ3ZWJ2aWV3Ij4NCiAgPHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjUyIiBoZWlnaHQ9IjUyIiByeD0iMTQiIGZpbGw9IiNBOUM2RTAiIC8+DQogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPg0KICAgIDxyZWN0IHg9IjE2IiB5PSIxNCIgd2lkdGg9IjMyIiBoZWlnaHQ9IjM2IiByeD0iNyIgLz4NCiAgICA8cGF0aCBkPSJNMTYgMjRoMzIiIC8+DQogICAgPGNpcmNsZSBjeD0iMzIiIGN5PSIzNyIgcj0iNyIgLz4NCiAgICA8cGF0aCBkPSJNMjUgMzdoMTRNMjkgMzEuNWExMCAxMCAwIDAgMCAwIDExTTM1IDMxLjVhMTAgMTAgMCAwIDEgMCAxMSIgLz4NCiAgPC9nPg0KPC9zdmc+DQo="
-      },
       "platforms": {
         "windows": {
           "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vwebview-0.1.16/webview-0.1.16-windows.zip",
@@ -448,22 +372,96 @@
           "sizeBytes": 7046190
         }
       },
+      "type": "desktop-app",
+      "version": "0.1.16"
+    },
+    {
+      "commands": [
+        {
+          "id": "folders",
+          "title": "打开收藏夹"
+        }
+      ],
+      "description": "剪贴板历史 v5 canary 测试应用",
       "displayMode": "default",
-      "commands": []
+      "icon": {
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJDbGlwYm9hcmQgSGlzdG9yeSI+DQogIDxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1MiIgcng9IjE0IiBmaWxsPSIjQTlEM0Q5IiAvPg0KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4NCiAgICA8cGF0aCBkPSJNMjYgMThoMTIiIC8+DQogICAgPHBhdGggZD0iTTI2IDE0aDEydjZIMjZ6IiAvPg0KICAgIDxwYXRoIGQ9Ik0yMiAyMHYzMGgyMFYyMCIgLz4NCiAgICA8cGF0aCBkPSJNMjYgMzBoMTIiIC8+DQogICAgPHBhdGggZD0iTTI2IDM4aDEwIiAvPg0KICA8L2c+DQo8L3N2Zz4NCg==",
+        "type": "data"
+      },
+      "id": "clipboard-history",
+      "name": "剪贴板历史",
+      "platforms": {
+        "windows": {
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vclipboard-history-1.0.13/clipboard-history-1.0.13-windows.zip",
+          "sha256": "f6a40c8d6070cd0b8d3271ebc5d53d6bc62a793d519928f82e024da5ae2757c9",
+          "sizeBytes": 3684226
+        }
+      },
+      "version": "1.0.13"
+    },
+    {
+      "commands": [
+        {
+          "id": "open-settings",
+          "title": "打开收藏集设置"
+        },
+        {
+          "id": "add-folder",
+          "title": "添加收藏文件夹"
+        },
+        {
+          "id": "open-folders",
+          "title": "打开收藏集"
+        },
+        {
+          "id": "add-collection",
+          "title": "添加收藏"
+        }
+      ],
+      "description": "收藏集 v5 应用，支持收藏文件夹、网址、文件、分组与桌面视图",
+      "displayMode": "default",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGb2xkZXJzIj4NCiAgPHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjUyIiBoZWlnaHQ9IjUyIiByeD0iMTQiIGZpbGw9IiNEOUMwQTkiIC8+DQogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPg0KICAgIDxwYXRoIGQ9Ik0xNiAyNGgxNGw0IDRoMTR2MjJIMTZ6IiAvPg0KICAgIDxwYXRoIGQ9Ik0xNiAyNHYtNGgxNGw0IDQiIC8+DQogIDwvZz4NCjwvc3ZnPg0K",
+        "type": "data"
+      },
+      "id": "folders",
+      "name": "收藏集",
+      "platforms": {
+        "windows": {
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vfolders-0.1.19/folders-0.1.19-windows.zip",
+          "sha256": "ae49bbf277b98b0d4e0f52a9f87b69ae14a28faff1a8182e8792066b29089fc7",
+          "sizeBytes": 6470461
+        }
+      },
+      "type": "desktop-app",
+      "version": "0.1.19"
     }
   ],
+  "catalogVersion": 2,
+  "generatedAt": "2026-12-01T07:20:28.7995279Z",
+  "host": {
+    "id": "fast-window",
+    "name": "Fast Window",
+    "platforms": {
+      "windows": {
+        "downloadUrl": "https://github.com/noelle-silva/fast-window/releases/download/vhost-1.9.4/fast-window-1.9.4-windows-x64.msi",
+        "installerType": "msi",
+        "sha256": "fddbabc4af78be284fe4a6ea1f24c3fcdef87e269f8d12a06a8bdd048c9be97f",
+        "sizeBytes": 3653632
+      }
+    },
+    "version": "1.9.4"
+  },
   "plugins": [
     {
+      "description": "安全表达式计算：+ - * / ^，支持括号、历史记录、复制/粘贴",
+      "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vcalculator-1.0.2/calculator-1.0.2.zip",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20role%3D%22img%22%20aria-label%3D%22Calculator%22%3E%0A%20%20%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%2252%22%20height%3D%2252%22%20rx%3D%2214%22%20fill%3D%22%23B2D9A9%22%20%2F%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2216%22%20width%3D%2224%22%20height%3D%2232%22%20rx%3D%226%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M24%2024h16%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M26%2032h0M32%2032h0M38%2032h0%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M26%2040h0M32%2040h0M38%2040h0%22%20%2F%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Cg%20fill%3D%22%23FFFFFF%22%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2226%22%20cy%3D%2232%22%20r%3D%222%22%20%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%222%22%20%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2238%22%20cy%3D%2232%22%20r%3D%222%22%20%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2226%22%20cy%3D%2240%22%20r%3D%222%22%20%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2232%22%20cy%3D%2240%22%20r%3D%222%22%20%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2238%22%20cy%3D%2240%22%20r%3D%222%22%20%2F%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E%0A",
+        "type": "data"
+      },
       "id": "calculator",
       "name": "计算器",
-      "description": "安全表达式计算：+ - * / ^，支持括号、历史记录、复制/粘贴",
-      "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20role%3D%22img%22%20aria-label%3D%22Calculator%22%3E%0A%20%20%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%2252%22%20height%3D%2252%22%20rx%3D%2214%22%20fill%3D%22%23B2D9A9%22%20%2F%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%20%20%3Crect%20x%3D%2220%22%20y%3D%2216%22%20width%3D%2224%22%20height%3D%2232%22%20rx%3D%226%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M24%2024h16%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M26%2032h0M32%2032h0M38%2032h0%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M26%2040h0M32%2040h0M38%2040h0%22%20%2F%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Cg%20fill%3D%22%23FFFFFF%22%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2226%22%20cy%3D%2232%22%20r%3D%222%22%20%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%222%22%20%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2238%22%20cy%3D%2232%22%20r%3D%222%22%20%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2226%22%20cy%3D%2240%22%20r%3D%222%22%20%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2232%22%20cy%3D%2240%22%20r%3D%222%22%20%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2238%22%20cy%3D%2240%22%20r%3D%222%22%20%2F%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E%0A"
-      },
-      "version": "1.0.2",
-      "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vcalculator-1.0.2/calculator-1.0.2.zip",
-      "sha256": "524def85d627310aea3b468d964cdb7a91e592d085cf8d067080787cdfa3f538",
       "requires": [
         "tauri:plugin:clipboard-manager|read_text",
         "tauri:plugin:clipboard-manager|write_text",
@@ -472,19 +470,19 @@
         "tauri:plugin_files_list_dir",
         "tauri:plugin_files_read_text",
         "tauri:plugin_files_write_text"
-      ]
+      ],
+      "sha256": "524def85d627310aea3b468d964cdb7a91e592d085cf8d067080787cdfa3f538",
+      "version": "1.0.2"
     },
     {
+      "description": "查看和管理剪贴板历史记录",
+      "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vclipboard-history-1.0.2/clipboard-history-1.0.2.zip",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20role%3D%22img%22%20aria-label%3D%22Clipboard%20History%22%3E%0A%20%20%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%2252%22%20height%3D%2252%22%20rx%3D%2214%22%20fill%3D%22%23A9D3D9%22%20%2F%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M26%2018h12%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M26%2014h12v6H26z%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M22%2020v30h20V20%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M26%2030h12%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M26%2038h10%22%20%2F%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E%0A",
+        "type": "data"
+      },
       "id": "clipboard-history",
       "name": "剪贴板历史",
-      "description": "查看和管理剪贴板历史记录",
-      "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20role%3D%22img%22%20aria-label%3D%22Clipboard%20History%22%3E%0A%20%20%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%2252%22%20height%3D%2252%22%20rx%3D%2214%22%20fill%3D%22%23A9D3D9%22%20%2F%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M26%2018h12%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M26%2014h12v6H26z%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M22%2020v30h20V20%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M26%2030h12%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M26%2038h10%22%20%2F%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E%0A"
-      },
-      "version": "1.0.2",
-      "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vclipboard-history-1.0.2/clipboard-history-1.0.2.zip",
-      "sha256": "2214ed5950b85fa940fba4a84c65643bc73c054129f223c8c443caa99c3c18ad",
       "requires": [
         "tauri:clipboard_write_image_data_url",
         "tauri:plugin:clipboard-manager|write_text",
@@ -499,38 +497,38 @@
         "tauri:task_create",
         "tauri:task_get",
         "tauri:task_list"
-      ]
+      ],
+      "sha256": "2214ed5950b85fa940fba4a84c65643bc73c054129f223c8c443caa99c3c18ad",
+      "version": "1.0.2"
     },
     {
+      "description": "快速记录和管理备忘信息",
+      "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vmemo-1.0.2/memo-1.0.2.zip",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20role%3D%22img%22%20aria-label%3D%22Memo%22%3E%0A%20%20%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%2252%22%20height%3D%2252%22%20rx%3D%2214%22%20fill%3D%22%23D9A9A9%22%20%2F%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M20%2018h20l4%204v24H20z%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M40%2018v8h8%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M24%2032h16%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M24%2040h12%22%20%2F%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E%0A",
+        "type": "data"
+      },
       "id": "memo",
       "name": "快捷备忘录",
-      "description": "快速记录和管理备忘信息",
-      "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20role%3D%22img%22%20aria-label%3D%22Memo%22%3E%0A%20%20%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%2252%22%20height%3D%2252%22%20rx%3D%2214%22%20fill%3D%22%23D9A9A9%22%20%2F%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M20%2018h20l4%204v24H20z%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M40%2018v8h8%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M24%2032h16%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M24%2040h12%22%20%2F%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E%0A"
-      },
-      "version": "1.0.2",
-      "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vmemo-1.0.2/memo-1.0.2.zip",
-      "sha256": "b585c4c37e4af03990f3188b49cbe957035f0838041f990cc99cedbbfd933e6b",
       "requires": [
         "tauri:plugin:window|start_dragging",
         "tauri:plugin_files_delete",
         "tauri:plugin_files_list_dir",
         "tauri:plugin_files_read_text",
         "tauri:plugin_files_write_text"
-      ]
+      ],
+      "sha256": "b585c4c37e4af03990f3188b49cbe957035f0838041f990cc99cedbbfd933e6b",
+      "version": "1.0.2"
     },
     {
+      "description": "收藏、分组管理常用网站，点击即可用浏览器打开",
+      "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vbookmarks-1.0.2/bookmarks-1.0.2.zip",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20role%3D%22img%22%20aria-label%3D%22Bookmarks%22%3E%0A%20%20%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%2252%22%20height%3D%2252%22%20rx%3D%2214%22%20fill%3D%22%23D9D0A9%22%20%2F%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M24%2018h16v30l-8-6-8%206z%22%20%2F%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E%0A",
+        "type": "data"
+      },
       "id": "bookmarks",
       "name": "网站收藏",
-      "description": "收藏、分组管理常用网站，点击即可用浏览器打开",
-      "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20role%3D%22img%22%20aria-label%3D%22Bookmarks%22%3E%0A%20%20%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%2252%22%20height%3D%2252%22%20rx%3D%2214%22%20fill%3D%22%23D9D0A9%22%20%2F%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M24%2018h16v30l-8-6-8%206z%22%20%2F%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E%0A"
-      },
-      "version": "1.0.2",
-      "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vbookmarks-1.0.2/bookmarks-1.0.2.zip",
-      "sha256": "fb1d41107483fd1d4b9e67de0ac4d46e139c7cea7fccb10087c95f9953653475",
       "requires": [
         "tauri:http_request",
         "tauri:http_request_base64",
@@ -543,19 +541,19 @@
         "tauri:plugin_images_delete",
         "tauri:plugin_images_read",
         "tauri:plugin_images_write_base64"
-      ]
+      ],
+      "sha256": "fb1d41107483fd1d4b9e67de0ac4d46e139c7cea7fccb10087c95f9953653475",
+      "version": "1.0.2"
     },
     {
+      "description": "收藏常用本地文件夹，点击即可在文件管理器打开",
+      "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vfolders-1.0.2/folders-1.0.2.zip",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20role%3D%22img%22%20aria-label%3D%22Folders%22%3E%0A%20%20%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%2252%22%20height%3D%2252%22%20rx%3D%2214%22%20fill%3D%22%23D9C0A9%22%20%2F%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M16%2024h14l4%204h14v22H16z%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M16%2024v-4h14l4%204%22%20%2F%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E%0A",
+        "type": "data"
+      },
       "id": "folders",
       "name": "文件夹收藏",
-      "description": "收藏常用本地文件夹，点击即可在文件管理器打开",
-      "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20role%3D%22img%22%20aria-label%3D%22Folders%22%3E%0A%20%20%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%2252%22%20height%3D%2252%22%20rx%3D%2214%22%20fill%3D%22%23D9C0A9%22%20%2F%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M16%2024h14l4%204h14v22H16z%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M16%2024v-4h14l4%204%22%20%2F%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E%0A"
-      },
-      "version": "1.0.2",
-      "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vfolders-1.0.2/folders-1.0.2.zip",
-      "sha256": "a3d46269e81069e3d0175ad58ed8f062655c7455b1fddc481d3c36e2af5d7feb",
       "requires": [
         "tauri:plugin:window|start_dragging",
         "tauri:plugin_files_delete",
@@ -564,37 +562,37 @@
         "tauri:plugin_files_write_text",
         "tauri:plugin_open_dir",
         "tauri:plugin_pick_dir"
-      ]
+      ],
+      "sha256": "a3d46269e81069e3d0175ad58ed8f062655c7455b1fddc481d3c36e2af5d7feb",
+      "version": "1.0.2"
     },
     {
+      "description": "上传/拖拽/粘贴图片，调用 trace.moe 进行以图找番",
+      "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vanime-finder-1.0.1/anime-finder-1.0.1.zip",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20role%3D%22img%22%20aria-label%3D%22Anime%20Finder%22%3E%0A%20%20%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%2252%22%20height%3D%2252%22%20rx%3D%2214%22%20fill%3D%22%23D9B7A9%22%20%2F%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2228%22%20cy%3D%2230%22%20r%3D%2210%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M36%2038l10%2010%22%20%2F%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Cpath%20d%3D%22M26%2025l10%205-10%205z%22%20fill%3D%22%23FFFFFF%22%20%2F%3E%0A%3C%2Fsvg%3E%0A",
+        "type": "data"
+      },
       "id": "anime-finder",
       "name": "以图找番",
-      "description": "上传/拖拽/粘贴图片，调用 trace.moe 进行以图找番",
-      "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20role%3D%22img%22%20aria-label%3D%22Anime%20Finder%22%3E%0A%20%20%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%2252%22%20height%3D%2252%22%20rx%3D%2214%22%20fill%3D%22%23D9B7A9%22%20%2F%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2228%22%20cy%3D%2230%22%20r%3D%2210%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M36%2038l10%2010%22%20%2F%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Cpath%20d%3D%22M26%2025l10%205-10%205z%22%20fill%3D%22%23FFFFFF%22%20%2F%3E%0A%3C%2Fsvg%3E%0A"
-      },
-      "version": "1.0.1",
-      "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vanime-finder-1.0.1/anime-finder-1.0.1.zip",
-      "sha256": "71d6acb5f843b91dbd89119e826c7ddc7073de90dcc5965e37819d4bd50e9ce0",
       "requires": [
         "tauri:clipboard_read_image_data_url",
         "tauri:http_request",
         "tauri:plugin:clipboard-manager|write_text",
         "tauri:plugin:window|start_dragging"
-      ]
+      ],
+      "sha256": "71d6acb5f843b91dbd89119e826c7ddc7073de90dcc5965e37819d4bd50e9ce0",
+      "version": "1.0.1"
     },
     {
+      "description": "左侧输入提示词，右侧出图；一次请求一次返回（无上下文）；默认保存到 data/ai-draw/output（兼容旧目录 output-images），可通过资源管理器选择输出目录",
+      "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vai-draw-1.4.8/ai-draw-1.4.8.zip",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20role%3D%22img%22%20aria-label%3D%22AI%20Draw%22%3E%0A%20%20%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%2252%22%20height%3D%2252%22%20rx%3D%2214%22%20fill%3D%22%23C0A9D9%22%20%2F%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M22%2042l22-22%206%206-22%2022H22z%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M38%2018l8%208%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M22%2042l10-2-8-8-2%2010z%22%20%2F%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E%0A",
+        "type": "data"
+      },
       "id": "ai-draw",
       "name": "AI 绘图",
-      "description": "左侧输入提示词，右侧出图；一次请求一次返回（无上下文）；默认保存到 data/ai-draw/output（兼容旧目录 output-images），可通过资源管理器选择输出目录",
-      "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20role%3D%22img%22%20aria-label%3D%22AI%20Draw%22%3E%0A%20%20%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%2252%22%20height%3D%2252%22%20rx%3D%2214%22%20fill%3D%22%23C0A9D9%22%20%2F%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M22%2042l22-22%206%206-22%2022H22z%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M38%2018l8%208%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M22%2042l10-2-8-8-2%2010z%22%20%2F%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E%0A"
-      },
-      "version": "1.4.8",
-      "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vai-draw-1.4.8/ai-draw-1.4.8.zip",
-      "sha256": "7e64bf02af385d2ab208e16977306cbe912e4098abef6a2648351fe6263e9959",
       "requires": [
         "tauri:clipboard_write_image_data_url",
         "tauri:http_request",
@@ -617,19 +615,19 @@
         "tauri:task_create",
         "tauri:task_get",
         "tauri:task_list"
-      ]
+      ],
+      "sha256": "7e64bf02af385d2ab208e16977306cbe912e4098abef6a2648351fe6263e9959",
+      "version": "1.4.8"
     },
     {
+      "description": "多供应商 + 角色系统的 AI 聊天；支持 Markdown/LaTeX/HTML(div) 渲染",
+      "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vai-chat-1.3.7/ai-chat-1.3.7.zip",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20role%3D%22img%22%20aria-label%3D%22AI%20Chat%22%3E%0A%20%20%3Cpath%0A%20%20%20%20d%3D%22M20%2012h24c8.284%200%2015%206.716%2015%2015v3c0%208.284-6.716%2015-15%2015H31.5L22%2055v-10h-2c-8.284%200-15-6.716-15-15v-3c0-8.284%206.716-15%2015-15Z%22%0A%20%20%20%20fill%3D%22%23D9A3B3%22%0A%20%20%2F%3E%0A%20%20%3Ccircle%20cx%3D%2226%22%20cy%3D%2229%22%20r%3D%223%22%20fill%3D%22%23FFFFFF%22%20%2F%3E%0A%20%20%3Ccircle%20cx%3D%2234%22%20cy%3D%2229%22%20r%3D%223%22%20fill%3D%22%23FFFFFF%22%20%2F%3E%0A%20%20%3Ccircle%20cx%3D%2242%22%20cy%3D%2229%22%20r%3D%223%22%20fill%3D%22%23FFFFFF%22%20%2F%3E%0A%3C%2Fsvg%3E%0A",
+        "type": "data"
+      },
       "id": "ai-chat",
       "name": "AI 聊天",
-      "description": "多供应商 + 角色系统的 AI 聊天；支持 Markdown/LaTeX/HTML(div) 渲染",
-      "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20role%3D%22img%22%20aria-label%3D%22AI%20Chat%22%3E%0A%20%20%3Cpath%0A%20%20%20%20d%3D%22M20%2012h24c8.284%200%2015%206.716%2015%2015v3c0%208.284-6.716%2015-15%2015H31.5L22%2055v-10h-2c-8.284%200-15-6.716-15-15v-3c0-8.284%206.716-15%2015-15Z%22%0A%20%20%20%20fill%3D%22%23D9A3B3%22%0A%20%20%2F%3E%0A%20%20%3Ccircle%20cx%3D%2226%22%20cy%3D%2229%22%20r%3D%223%22%20fill%3D%22%23FFFFFF%22%20%2F%3E%0A%20%20%3Ccircle%20cx%3D%2234%22%20cy%3D%2229%22%20r%3D%223%22%20fill%3D%22%23FFFFFF%22%20%2F%3E%0A%20%20%3Ccircle%20cx%3D%2242%22%20cy%3D%2229%22%20r%3D%223%22%20fill%3D%22%23FFFFFF%22%20%2F%3E%0A%3C%2Fsvg%3E%0A"
-      },
-      "version": "1.3.7",
-      "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vai-chat-1.3.7/ai-chat-1.3.7.zip",
-      "sha256": "4ee97695ccb9a0f33947027de55baaaf93c5b26eeebb869502fdf84152b3bd79",
       "requires": [
         "tauri:clipboard_write_image_data_url",
         "tauri:http_request",
@@ -647,19 +645,19 @@
         "tauri:plugin_images_read",
         "tauri:plugin_images_write_base64",
         "tauri:plugin_pick_images"
-      ]
+      ],
+      "sha256": "4ee97695ccb9a0f33947027de55baaaf93c5b26eeebb869502fdf84152b3bd79",
+      "version": "1.3.7"
     },
     {
+      "description": "每个空间独立模板与默认模型；左侧输入（支持粘贴/上传图片），右侧输出；一次请求一次返回",
+      "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vai-once-1.1.4/ai-once-1.1.4.zip",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20role%3D%22img%22%20aria-label%3D%22AI%20Once%22%3E%0A%20%20%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%2252%22%20height%3D%2252%22%20rx%3D%2214%22%20fill%3D%22%23A9D9C9%22%20%2F%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M32%2014v6%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M28%2014h8%22%20%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2218%22%20y%3D%2222%22%20width%3D%2228%22%20height%3D%2224%22%20rx%3D%228%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M24%2030h0%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M40%2030h0%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M26%2040h12%22%20%2F%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Cg%20fill%3D%22%23FFFFFF%22%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2224%22%20cy%3D%2230%22%20r%3D%222.5%22%20%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2240%22%20cy%3D%2230%22%20r%3D%222.5%22%20%2F%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E%0A",
+        "type": "data"
+      },
       "id": "ai-once",
       "name": "AI 一次性响应",
-      "description": "每个空间独立模板与默认模型；左侧输入（支持粘贴/上传图片），右侧输出；一次请求一次返回",
-      "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20role%3D%22img%22%20aria-label%3D%22AI%20Once%22%3E%0A%20%20%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%2252%22%20height%3D%2252%22%20rx%3D%2214%22%20fill%3D%22%23A9D9C9%22%20%2F%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M32%2014v6%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M28%2014h8%22%20%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2218%22%20y%3D%2222%22%20width%3D%2228%22%20height%3D%2224%22%20rx%3D%228%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M24%2030h0%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M40%2030h0%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M26%2040h12%22%20%2F%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Cg%20fill%3D%22%23FFFFFF%22%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2224%22%20cy%3D%2230%22%20r%3D%222.5%22%20%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2240%22%20cy%3D%2230%22%20r%3D%222.5%22%20%2F%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E%0A"
-      },
-      "version": "1.1.4",
-      "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vai-once-1.1.4/ai-once-1.1.4.zip",
-      "sha256": "7e871405febdb2e6c375d3a0db588b4b8896bf10ed3a696d745e875b0e3ff587",
       "requires": [
         "tauri:http_request",
         "tauri:plugin:clipboard-manager|write_text",
@@ -668,19 +666,19 @@
         "tauri:plugin_files_list_dir",
         "tauri:plugin_files_read_text",
         "tauri:plugin_files_write_text"
-      ]
+      ],
+      "sha256": "7e871405febdb2e6c375d3a0db588b4b8896bf10ed3a696d745e875b0e3ff587",
+      "version": "1.1.4"
     },
     {
+      "description": "HTML 原子笔记：Notes/Assets + 索引库",
+      "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vhyperion-0.1.1/hyperion-0.1.1.zip",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%0A%20%20%3Crect%20x%3D%226%22%20y%3D%228%22%20width%3D%2252%22%20height%3D%2248%22%20rx%3D%2210%22%20fill%3D%22%23111827%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M18%2022h28M18%2032h22M18%2042h26%22%20stroke%3D%22%23E5E7EB%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%2248%22%20cy%3D%2218%22%20r%3D%226%22%20fill%3D%22%23F59E0B%22%2F%3E%0A%3C%2Fsvg%3E%0A",
+        "type": "data"
+      },
       "id": "hyperion",
       "name": "Hyperion",
-      "description": "HTML 原子笔记：Notes/Assets + 索引库",
-      "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%0A%20%20%3Crect%20x%3D%226%22%20y%3D%228%22%20width%3D%2252%22%20height%3D%2248%22%20rx%3D%2210%22%20fill%3D%22%23111827%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M18%2022h28M18%2032h22M18%2042h26%22%20stroke%3D%22%23E5E7EB%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%2248%22%20cy%3D%2218%22%20r%3D%226%22%20fill%3D%22%23F59E0B%22%2F%3E%0A%3C%2Fsvg%3E%0A"
-      },
-      "version": "0.1.1",
-      "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vhyperion-0.1.1/hyperion-0.1.1.zip",
-      "sha256": "dd0266e299077ce2899970c6ea46d8ebd55b59cae328445802f4b7cebb7e0c6a",
       "requires": [
         "tauri:plugin_files_delete",
         "tauri:plugin_files_list_dir",
@@ -693,19 +691,19 @@
         "tauri:plugin_open_dir",
         "tauri:plugin_pick_images",
         "tauri:plugin_pick_output_dir"
-      ]
+      ],
+      "sha256": "dd0266e299077ce2899970c6ea46d8ebd55b59cae328445802f4b7cebb7e0c6a",
+      "version": "0.1.1"
     },
     {
+      "description": "收藏常用目录，一键用 VSCode 打开",
+      "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vvscode-workspaces-1.0.2/vscode-workspaces-1.0.2.zip",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20role%3D%22img%22%20aria-label%3D%22VSCode%20Workspaces%22%3E%0A%20%20%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%2252%22%20height%3D%2252%22%20rx%3D%2214%22%20fill%3D%22%23A9AED9%22%20%2F%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M26%2022l-10%2010%2010%2010%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M38%2022l10%2010-10%2010%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M30%2046h4%22%20%2F%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E%0A",
+        "type": "data"
+      },
       "id": "vscode-workspaces",
       "name": "VSCode 工作区",
-      "description": "收藏常用目录，一键用 VSCode 打开",
-      "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20role%3D%22img%22%20aria-label%3D%22VSCode%20Workspaces%22%3E%0A%20%20%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%2252%22%20height%3D%2252%22%20rx%3D%2214%22%20fill%3D%22%23A9AED9%22%20%2F%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M26%2022l-10%2010%2010%2010%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M38%2022l10%2010-10%2010%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M30%2046h4%22%20%2F%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E%0A"
-      },
-      "version": "1.0.2",
-      "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vvscode-workspaces-1.0.2/vscode-workspaces-1.0.2.zip",
-      "sha256": "f3cba0d6f4cfaad8588fe3d5785683e0d33318c92e8873d09f31b696a3233a91",
       "requires": [
         "tauri:open_external_uri",
         "tauri:plugin:window|start_dragging",
@@ -714,19 +712,19 @@
         "tauri:plugin_files_read_text",
         "tauri:plugin_files_write_text",
         "tauri:plugin_pick_dir"
-      ]
+      ],
+      "sha256": "f3cba0d6f4cfaad8588fe3d5785683e0d33318c92e8873d09f31b696a3233a91",
+      "version": "1.0.2"
     },
     {
+      "description": "管理网站地址，点击后在新窗口打开网页",
+      "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vweb-view-1.0.2/web-view-1.0.2.zip",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20role%3D%22img%22%20aria-label%3D%22Web%20View%22%3E%0A%20%20%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%2252%22%20height%3D%2252%22%20rx%3D%2214%22%20fill%3D%22%23A9D9D3%22%20%2F%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2214%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M18%2032h28%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M32%2018c4%205%206%209%206%2014s-2%209-6%2014%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M32%2018c-4%205-6%209-6%2014s2%209%206%2014%22%20%2F%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E%0A",
+        "type": "data"
+      },
       "id": "web-view",
       "name": "Web View",
-      "description": "管理网站地址，点击后在新窗口打开网页",
-      "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20role%3D%22img%22%20aria-label%3D%22Web%20View%22%3E%0A%20%20%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%2252%22%20height%3D%2252%22%20rx%3D%2214%22%20fill%3D%22%23A9D9D3%22%20%2F%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2214%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M18%2032h28%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M32%2018c4%205%206%209%206%2014s-2%209-6%2014%22%20%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M32%2018c-4%205-6%209-6%2014s2%209%206%2014%22%20%2F%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E%0A"
-      },
-      "version": "1.0.2",
-      "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vweb-view-1.0.2/web-view-1.0.2.zip",
-      "sha256": "421f858328cc3a066e83ad5f2f45fff28be36a986ae83609bf29d32285574c0d",
       "requires": [
         "tauri:http_request",
         "tauri:http_request_base64",
@@ -739,7 +737,9 @@
         "tauri:plugin_images_delete",
         "tauri:plugin_images_read",
         "tauri:plugin_images_write_base64"
-      ]
+      ],
+      "sha256": "421f858328cc3a066e83ad5f2f45fff28be36a986ae83609bf29d32285574c0d",
+      "version": "1.0.2"
     }
   ]
 }
