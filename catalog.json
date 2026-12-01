@@ -275,30 +275,26 @@
           "title": "打开 eucli-code-factory-console"
         },
         {
-          "id": "open-jobs",
-          "title": "查看作业中心"
-        },
-        {
           "id": "open-connection",
           "title": "设置服务器连接"
         }
       ],
-      "description": "eucli-cfd 的可视化客户端：观测与操作开发空间、分支、合并队列与作业",
+      "description": "eucli-cfd 的可视化客户端：观测与操作开发空间、分支、端口与 PR 看板",
       "icon": {
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1jb2RlLWZhY3RvcnktY29uc29sZSI+DQogIDxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE0IiBmaWxsPSIjMWY1ZjRmIi8+DQogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2Utd2lkdGg9IjMiPg0KICAgIDxwYXRoIGQ9Ik0xNyA0NFYyNmw3IDcgNy03djE4Ii8+DQogICAgPHBhdGggZD0iTTQxIDI2djE4bDctNSIvPg0KICA8L2c+DQogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2Utd2lkdGg9IjMiPg0KICAgIDxjaXJjbGUgY3g9IjQ1IiBjeT0iMjAiIHI9IjQuNSIvPg0KICAgIDxwYXRoIGQ9Ik00NSAxMi41djNNNDUgMjQuNXYzTTM3LjUgMjBoM000OS41IDIwaDNNMzkuNyAxNC43bDIuMSAyLjFNNDguMiAyMy4ybDIuMSAyLjFNNTAuMyAxNC43bC0yLjEgMi4xTTQxLjggMjMuMmwtMi4xIDIuMSIvPg0KICA8L2c+DQo8L3N2Zz4NCg==",
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1jb2RlLWZhY3RvcnktY29uc29sZSI+CiAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxZjVmNGYiLz4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIzIj4KICAgIDxwYXRoIGQ9Ik0xNyA0NFYyNmw3IDcgNy03djE4Ii8+CiAgICA8cGF0aCBkPSJNNDEgMjZ2MThsNy01Ii8+CiAgPC9nPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2Utd2lkdGg9IjMiPgogICAgPGNpcmNsZSBjeD0iNDUiIGN5PSIyMCIgcj0iNC41Ii8+CiAgICA8cGF0aCBkPSJNNDUgMTIuNXYzTTQ1IDI0LjV2M00zNy41IDIwaDNNNDkuNSAyMGgzTTM5LjcgMTQuN2wyLjEgMi4xTTQ4LjIgMjMuMmwyLjEgMi4xTTUwLjMgMTQuN2wtMi4xIDIuMU00MS44IDIzLjJsLTIuMSAyLjEiLz4KICA8L2c+Cjwvc3ZnPgo=",
         "type": "data"
       },
       "id": "eucli-code-factory-console",
       "name": "eucli-code-factory-console",
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veucli-code-factory-console-0.2.2/eucli-code-factory-console-0.2.2-windows.zip",
-          "sha256": "4d1a0ccb1c586ac80a9bc99815cc0b019fd457666775e4b8bbbff353b94c8140",
-          "sizeBytes": 6557793
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veucli-code-factory-console-0.3.0/eucli-code-factory-console-0.3.0-windows.zip",
+          "sha256": "a6323bbf73bd72eb2b715817f31bcc063ad2dfad4d08ff966292df71b290d417",
+          "sizeBytes": 6374384
         }
       },
       "type": "desktop-app",
-      "version": "0.2.2"
+      "version": "0.3.0"
     },
     {
       "commands": [],
@@ -438,7 +434,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-01T07:20:28.7995279Z",
+  "generatedAt": "2026-12-01T07:20:40.3951628Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
