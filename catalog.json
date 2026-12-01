@@ -260,13 +260,13 @@
       "name": "eucli-code-factory",
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veucli-code-factory-0.3.0/eucli-code-factory-0.3.0-windows.zip",
-          "sha256": "93d9956ebc5eb9c1a7a59355dec294e1abea6fcb8e093a86427f25372c6c42bd",
-          "sizeBytes": 3531746
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veucli-code-factory-0.3.1/eucli-code-factory-0.3.1-windows.zip",
+          "sha256": "e2a40dccf524dbf5bf5d9dd7955953680df7a833a5f06e089f96841459f07715",
+          "sizeBytes": 3531796
         }
       },
       "type": "service-app",
-      "version": "0.3.0"
+      "version": "0.3.1"
     },
     {
       "commands": [
@@ -434,7 +434,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-01T07:20:40.3951628Z",
+  "generatedAt": "2026-12-01T07:29:58.930865Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
