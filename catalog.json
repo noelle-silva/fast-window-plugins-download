@@ -251,7 +251,7 @@
     },
     {
       "commands": [],
-      "description": "多分支并行开发体系的服务器：开分支与退役、分配实例身份与端口、PR 看板",
+      "description": "多分支并行开发体系的服务器：开分支与退役、分配实例身份与端口、PR 看板、只读 Git 视图",
       "icon": {
         "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4KICA8cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iIzBmNzY2ZSIvPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIzLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgICA8cGF0aCBkPSJNMTggMTR2MzYiLz4KICAgIDxwYXRoIGQ9Ik0xOCAyMmMwIDggMTIgNiAxMiAxNnYxMiIvPgogICAgPHBhdGggZD0iTTE4IDMwYzAgNiAyMiA0IDIyIDEydjgiLz4KICA8L2c+CiAgPGcgZmlsbD0iI2ZmZmZmZiI+CiAgICA8Y2lyY2xlIGN4PSIxOCIgY3k9IjE0IiByPSI0Ii8+CiAgICA8Y2lyY2xlIGN4PSIxOCIgY3k9IjUwIiByPSI0Ii8+CiAgPC9nPgogIDxnIGZpbGw9IiNmYmJmMjQiPgogICAgPGNpcmNsZSBjeD0iMzAiIGN5PSI1MCIgcj0iMy41Ii8+CiAgICA8Y2lyY2xlIGN4PSI0MCIgY3k9IjUwIiByPSIzLjUiLz4KICA8L2c+Cjwvc3ZnPgo=",
         "type": "data"
@@ -260,13 +260,13 @@
       "name": "eucli-code-factory",
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veucli-code-factory-0.3.1/eucli-code-factory-0.3.1-windows.zip",
-          "sha256": "e2a40dccf524dbf5bf5d9dd7955953680df7a833a5f06e089f96841459f07715",
-          "sizeBytes": 3531796
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veucli-code-factory-0.4.0/eucli-code-factory-0.4.0-windows.zip",
+          "sha256": "47f44d082aa1eba06e2774586e4418432af138a5223b6e967ef1a2c8e4b018d6",
+          "sizeBytes": 5485436
         }
       },
       "type": "service-app",
-      "version": "0.3.1"
+      "version": "0.4.0"
     },
     {
       "commands": [
@@ -434,7 +434,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-04T03:53:02.4211716Z",
+  "generatedAt": "2026-12-04T10:03:13.4742645Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
