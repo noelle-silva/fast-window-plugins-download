@@ -288,13 +288,13 @@
       "name": "eucli-code-factory-console",
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veucli-code-factory-console-0.4.0/eucli-code-factory-console-0.4.0-windows.zip",
-          "sha256": "9928385fb441e20e43eb4490d94f3e76cb25d0a9980ac8641939af762724ba13",
-          "sizeBytes": 8449882
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veucli-code-factory-console-0.5.0/eucli-code-factory-console-0.5.0-windows.zip",
+          "sha256": "0e9fe774a7db15a3c07ef8c1c1968649a151eb2e4cfe18c0b1c13b07e678528d",
+          "sizeBytes": 8493812
         }
       },
       "type": "desktop-app",
-      "version": "0.4.0"
+      "version": "0.5.0"
     },
     {
       "commands": [],
@@ -434,7 +434,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-04T12:51:15.1749148Z",
+  "generatedAt": "2026-12-04T12:52:14.2979323Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
