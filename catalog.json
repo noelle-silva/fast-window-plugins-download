@@ -279,7 +279,7 @@
           "title": "设置服务器连接"
         }
       ],
-      "description": "eucli-cfd 的可视化客户端：观测与操作开发空间、分支、端口与 PR 看板",
+      "description": "eucli-cfd 的可视化客户端：观测与操作开发空间、分支、端口、PR 看板与 Git 视图",
       "icon": {
         "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1jb2RlLWZhY3RvcnktY29uc29sZSI+CiAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxZjVmNGYiLz4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIzIj4KICAgIDxwYXRoIGQ9Ik0xNyA0NFYyNmw3IDcgNy03djE4Ii8+CiAgICA8cGF0aCBkPSJNNDEgMjZ2MThsNy01Ii8+CiAgPC9nPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2Utd2lkdGg9IjMiPgogICAgPGNpcmNsZSBjeD0iNDUiIGN5PSIyMCIgcj0iNC41Ii8+CiAgICA8cGF0aCBkPSJNNDUgMTIuNXYzTTQ1IDI0LjV2M00zNy41IDIwaDNNNDkuNSAyMGgzTTM5LjcgMTQuN2wyLjEgMi4xTTQ4LjIgMjMuMmwyLjEgMi4xTTUwLjMgMTQuN2wtMi4xIDIuMU00MS44IDIzLjJsLTIuMSAyLjEiLz4KICA8L2c+Cjwvc3ZnPgo=",
         "type": "data"
@@ -288,13 +288,13 @@
       "name": "eucli-code-factory-console",
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veucli-code-factory-console-0.3.1/eucli-code-factory-console-0.3.1-windows.zip",
-          "sha256": "e6716b6db7ea17135b2f56863e6b60e2e31addeb3e3dac28de325bad4856db40",
-          "sizeBytes": 6371781
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veucli-code-factory-console-0.4.0/eucli-code-factory-console-0.4.0-windows.zip",
+          "sha256": "9928385fb441e20e43eb4490d94f3e76cb25d0a9980ac8641939af762724ba13",
+          "sizeBytes": 8449882
         }
       },
       "type": "desktop-app",
-      "version": "0.3.1"
+      "version": "0.4.0"
     },
     {
       "commands": [],
@@ -434,7 +434,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-04T10:03:13.4742645Z",
+  "generatedAt": "2026-12-04T10:04:02.206089Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
