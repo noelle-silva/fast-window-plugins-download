@@ -185,20 +185,20 @@
       ],
       "description": "HyperCortex v5 知识库、笔记与附件工作台",
       "icon": {
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij4NCiAgPHJlY3QgeD0iNiIgeT0iOCIgd2lkdGg9IjUyIiBoZWlnaHQ9IjQ4IiByeD0iMTAiIGZpbGw9IiMxMTE4MjciLz4NCiAgPHBhdGggZD0iTTE4IDIyaDI4TTE4IDMyaDIyTTE4IDQyaDI2IiBzdHJva2U9IiNFNUU3RUIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogIDxjaXJjbGUgY3g9IjQ4IiBjeT0iMTgiIHI9IjYiIGZpbGw9IiNGNTlFMEIiLz4NCjwvc3ZnPg0K",
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij4KICA8cmVjdCB4PSI2IiB5PSI4IiB3aWR0aD0iNTIiIGhlaWdodD0iNDgiIHJ4PSIxMCIgZmlsbD0iIzExMTgyNyIvPgogIDxwYXRoIGQ9Ik0xOCAyMmgyOE0xOCAzMmgyMk0xOCA0MmgyNiIgc3Ryb2tlPSIjRTVFN0VCIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9IjQ4IiBjeT0iMTgiIHI9IjYiIGZpbGw9IiNGNTlFMEIiLz4KPC9zdmc+Cg==",
         "type": "data"
       },
       "id": "hypercortex",
       "name": "HyperCortex",
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vhypercortex-0.4.8/hypercortex-0.4.8-windows.zip",
-          "sha256": "b0033b63d779cb0bfd97c30df852852ad8158ed8b8ee91f1f7dc3f6930b2bb1a",
-          "sizeBytes": 41307405
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vhypercortex-0.4.9/hypercortex-0.4.9-windows.zip",
+          "sha256": "d9a3dc14691cb17e861f84faa730e1913ce63627d62ab19423de9f4034b48653",
+          "sizeBytes": 40964862
         }
       },
       "type": "desktop-app",
-      "version": "0.4.8"
+      "version": "0.4.9"
     },
     {
       "commands": [
@@ -432,7 +432,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-05T08:46:37.0156195Z",
+  "generatedAt": "2026-12-05T08:47:09.531212Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
