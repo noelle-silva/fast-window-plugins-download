@@ -144,22 +144,21 @@
         }
       ],
       "description": "Fast Window v5 Everything 搜索应用",
-      "displayMode": "default",
       "icon": {
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkV2ZXJ5dGhpbmciPg0KICA8cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgcng9IjMwIiBmaWxsPSIjZmZmZmZmIi8+DQogIDxjaXJjbGUgY3g9IjU3IiBjeT0iNTYiIHI9IjI2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmOTczMTYiIHN0cm9rZS13aWR0aD0iMTIiLz4NCiAgPHBhdGggZD0ibTc4IDc3IDIzIDIzIiBmaWxsPSJub25lIiBzdHJva2U9IiNmOTczMTYiIHN0cm9rZS13aWR0aD0iMTMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KPC9zdmc+DQo=",
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkV2ZXJ5dGhpbmciPgogIDxyZWN0IHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiByeD0iMzAiIGZpbGw9IiNmZmZmZmYiLz4KICA8Y2lyY2xlIGN4PSI1NyIgY3k9IjU2IiByPSIyNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjk3MzE2IiBzdHJva2Utd2lkdGg9IjEyIi8+CiAgPHBhdGggZD0ibTc4IDc3IDIzIDIzIiBmaWxsPSJub25lIiBzdHJva2U9IiNmOTczMTYiIHN0cm9rZS13aWR0aD0iMTMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8L3N2Zz4K",
         "type": "data"
       },
       "id": "everything",
       "name": "Everything",
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veverything-0.1.7/everything-0.1.7-windows.zip",
-          "sha256": "d3da78c21417b959ad0a4991f6224f9b6317cf0c2fa5e06b8d702a80f4dab4ac",
-          "sizeBytes": 6817237
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veverything-0.1.8/everything-0.1.8-windows.zip",
+          "sha256": "40fd9fc8a075c7762b27c1b77b5da06a99953b325126661da237ba941d1c0af1",
+          "sizeBytes": 6971661
         }
       },
       "type": "desktop-app",
-      "version": "0.1.7"
+      "version": "0.1.8"
     },
     {
       "commands": [
@@ -433,7 +432,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-05T00:08:13.6294712Z",
+  "generatedAt": "2026-12-05T08:46:37.0156195Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
