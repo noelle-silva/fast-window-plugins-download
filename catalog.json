@@ -192,13 +192,13 @@
       "name": "HyperCortex",
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vhypercortex-0.4.10/hypercortex-0.4.10-windows.zip",
-          "sha256": "df90446104e4bb9f88c3478ea609b0ebf5f0f8aec14928e35bffd9686495d3a8",
-          "sizeBytes": 41184187
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vhypercortex-0.4.11/hypercortex-0.4.11-windows.zip",
+          "sha256": "f6dadd7f244d30dd44e4f23b9dc5af5b0d9526fa90957eb520cde6b165bd203e",
+          "sizeBytes": 41185362
         }
       },
       "type": "desktop-app",
-      "version": "0.4.10"
+      "version": "0.4.11"
     },
     {
       "commands": [
@@ -432,7 +432,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-05T10:59:35.3405944Z",
+  "generatedAt": "2026-12-05T13:23:01.7142094Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
