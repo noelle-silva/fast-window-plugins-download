@@ -112,22 +112,21 @@
         }
       ],
       "description": "以仓库为单位管理和一键运行命令行命令",
-      "displayMode": "default",
       "icon": {
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJDb21tYW5kIFJ1bm5lciI+DQogIDxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1MiIgcng9IjE0IiBmaWxsPSIjQTlCNEQ5IiAvPg0KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4NCiAgICA8cmVjdCB4PSIxNiIgeT0iMTgiIHdpZHRoPSIzMiIgaGVpZ2h0PSIyOCIgcng9IjYiIC8+DQogICAgPHBhdGggZD0iTTE2IDI2aDMyIiAvPg0KICAgIDxwYXRoIGQ9Ik0yMiAzM2w1IDUtNSA1IiAvPg0KICAgIDxwYXRoIGQ9Ik0zMiA0M2g4IiAvPg0KICA8L2c+DQo8L3N2Zz4NCg==",
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJDb21tYW5kIFJ1bm5lciI+CiAgPHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjUyIiBoZWlnaHQ9IjUyIiByeD0iMTQiIGZpbGw9IiNBOUI0RDkiIC8+CiAgPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgICA8cmVjdCB4PSIxNiIgeT0iMTgiIHdpZHRoPSIzMiIgaGVpZ2h0PSIyOCIgcng9IjYiIC8+CiAgICA8cGF0aCBkPSJNMTYgMjZoMzIiIC8+CiAgICA8cGF0aCBkPSJNMjIgMzNsNSA1LTUgNSIgLz4KICAgIDxwYXRoIGQ9Ik0zMiA0M2g4IiAvPgogIDwvZz4KPC9zdmc+Cg==",
         "type": "data"
       },
       "id": "command-runner",
       "name": "Command Runner",
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vcommand-runner-0.1.16/command-runner-0.1.16-windows.zip",
-          "sha256": "1864c4fbfb8e28abcb295f247a6997dd9d7b28419df9a8682b06a6fc22563c2c",
-          "sizeBytes": 6052142
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vcommand-runner-0.1.17/command-runner-0.1.17-windows.zip",
+          "sha256": "bc1b24df56606c04e38c1b4c54d9ca55512308657b8b25f26a8b5409cf8e9dc3",
+          "sizeBytes": 6264684
         }
       },
       "type": "desktop-app",
-      "version": "0.1.16"
+      "version": "0.1.17"
     },
     {
       "commands": [
@@ -434,7 +433,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-04T14:51:46.2260071Z",
+  "generatedAt": "2026-12-05T00:08:13.6294712Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
