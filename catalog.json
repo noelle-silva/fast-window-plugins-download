@@ -404,13 +404,13 @@
       "name": "剪贴板历史",
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vclipboard-history-1.0.14/clipboard-history-1.0.14-windows.zip",
-          "sha256": "ed4667e73154d97aabf88fb6ca4463dc8aef67e7b370506347af7601a1ae8f23",
-          "sizeBytes": 3696658
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vclipboard-history-1.0.15/clipboard-history-1.0.15-windows.zip",
+          "sha256": "95b024d758278f0cd08cc272e41be35ac7ab46d96a93d72b21d93d992efc6108",
+          "sizeBytes": 3698318
         }
       },
       "type": "desktop-app",
-      "version": "1.0.14"
+      "version": "1.0.15"
     },
     {
       "commands": [
@@ -451,7 +451,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-11T15:47:14.3028585Z",
+  "generatedAt": "2026-12-11T16:03:34.0207207Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
