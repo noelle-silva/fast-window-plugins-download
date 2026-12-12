@@ -220,13 +220,13 @@
       "name": "Quick Bar",
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vquick-bar-0.2.0/quick-bar-0.2.0-windows.zip",
-          "sha256": "295a8a3428edf59f2c99c58d2d9bd87967f42c5c559a10e5620ae07a92a6850d",
-          "sizeBytes": 5448776
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vquick-bar-0.2.1/quick-bar-0.2.1-windows.zip",
+          "sha256": "7ca16f36882c46f55d37fd4223c0222aeb64101adcd5f409a2f9f2c86e27b35b",
+          "sizeBytes": 5463600
         }
       },
       "type": "desktop-app",
-      "version": "0.2.0"
+      "version": "0.2.1"
     },
     {
       "commands": [],
@@ -451,7 +451,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-12T03:41:22.7148862Z",
+  "generatedAt": "2026-12-12T03:42:58.0601555Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
